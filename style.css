@@ -25,11 +25,11 @@ a {
 }
 .small {
     max-width: 25vh;
-    clear: both;
 }
 .left {
     float: left;
     margin-right: 15px;
+    clear: both;
 }
 .right {
     float: right;
