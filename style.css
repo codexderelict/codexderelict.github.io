@@ -29,7 +29,6 @@ a {
 .left {
     float: left;
     margin-right: 15px;
-    clear: both;
 }
 .right {
     float: right;
