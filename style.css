@@ -34,3 +34,23 @@ a {
     float: right;
     margin-right: 15px;
 }
+.portrait {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.intro-text {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.intro-text h2 {
+    margin: 0 0 10px;
+}
+
+.intro-text p {
+    margin: 0;
+    line-height: 1.4;
+}
